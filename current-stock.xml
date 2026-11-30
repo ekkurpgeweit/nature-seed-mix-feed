@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<current_stock generated_at="2026-11-29T21:16:43.613Z" sales_channel="woocommerce" feed_last_updated="2026-11-29">
+<current_stock generated_at="2026-11-30T04:07:24.223Z" sales_channel="woocommerce" feed_last_updated="2026-11-30">
   <summary>
     <total_skus>130</total_skus>
     <total_value>8646</total_value>
     <low_stock_count>27</low_stock_count>
-    <overstock_count>49</overstock_count>
+    <overstock_count>50</overstock_count>
     <no_sales_count>8</no_sales_count>
     <new_count>0</new_count>
     <discontinued_count>11</discontinued_count>
     <critical_alerts>23</critical_alerts>
-    <warning_alerts>53</warning_alerts>
-    <avg_turnover_rate>38.78</avg_turnover_rate>
+    <warning_alerts>54</warning_alerts>
+    <avg_turnover_rate>38.54</avg_turnover_rate>
   </summary>
   <items>
     <item sku="2750AL-A" status="Overstock" alert="Warning">
@@ -19,12 +19,12 @@
       <qty_available>46</qty_available>
       <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>460</days_in_stock>
-      <inventory_age>28</inventory_age>
-      <turnover_rate>1.29</turnover_rate>
+      <days_in_stock>487.1</days_in_stock>
+      <inventory_age>29</inventory_age>
+      <turnover_rate>1.21</turnover_rate>
       <sales_30_day>1</sales_30_day>
-      <sales_90_day>15</sales_90_day>
-      <weighted_daily_velocity>0.1</weighted_daily_velocity>
+      <sales_90_day>14</sales_90_day>
+      <weighted_daily_velocity>0.09</weighted_daily_velocity>
       <last_sale_date>2026-11-01</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -35,7 +35,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>8820</days_in_stock>
-      <inventory_age>37</inventory_age>
+      <inventory_age>38</inventory_age>
       <turnover_rate>0.08</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>1</sales_90_day>
@@ -50,12 +50,12 @@
       <qty_available>21</qty_available>
       <qty_allocated>3</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>39.8</days_in_stock>
-      <inventory_age>9</inventory_age>
-      <turnover_rate>7.94</turnover_rate>
-      <sales_30_day>16</sales_30_day>
-      <sales_90_day>47</sales_90_day>
-      <weighted_daily_velocity>0.53</weighted_daily_velocity>
+      <days_in_stock>41.5</days_in_stock>
+      <inventory_age>10</inventory_age>
+      <turnover_rate>7.77</turnover_rate>
+      <sales_30_day>15</sales_30_day>
+      <sales_90_day>46</sales_90_day>
+      <weighted_daily_velocity>0.51</weighted_daily_velocity>
       <last_sale_date>2026-11-20</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -65,27 +65,27 @@
       <qty_available>72</qty_available>
       <qty_allocated>4</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>152.5</days_in_stock>
-      <inventory_age>17</inventory_age>
+      <days_in_stock>158</days_in_stock>
+      <inventory_age>18</inventory_age>
       <turnover_rate>3.26</turnover_rate>
-      <sales_30_day>8</sales_30_day>
+      <sales_30_day>7</sales_30_day>
       <sales_90_day>61</sales_90_day>
-      <weighted_daily_velocity>0.47</weighted_daily_velocity>
+      <weighted_daily_velocity>0.46</weighted_daily_velocity>
       <last_sale_date>2026-11-12</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
-    <item sku="CV-CNFW-5-LB" status="Optimal" alert="Good">
+    <item sku="CV-CNFW-5-LB" status="Overstock" alert="Warning">
       <product_name>CV-CNFW-5-LB</product_name>
       <qty_on_hand>11</qty_on_hand>
       <qty_available>10</qty_available>
       <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>81.8</days_in_stock>
-      <inventory_age>17</inventory_age>
-      <turnover_rate>4.79</turnover_rate>
-      <sales_30_day>3</sales_30_day>
-      <sales_90_day>13</sales_90_day>
-      <weighted_daily_velocity>0.12</weighted_daily_velocity>
+      <days_in_stock>100</days_in_stock>
+      <inventory_age>18</inventory_age>
+      <turnover_rate>4.42</turnover_rate>
+      <sales_30_day>2</sales_30_day>
+      <sales_90_day>12</sales_90_day>
+      <weighted_daily_velocity>0.1</weighted_daily_velocity>
       <last_sale_date>2026-11-12</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -96,7 +96,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>110.8</days_in_stock>
-      <inventory_age>28</inventory_age>
+      <inventory_age>29</inventory_age>
       <turnover_rate>5.07</turnover_rate>
       <sales_30_day>1</sales_30_day>
       <sales_90_day>10</sales_90_day>
@@ -110,12 +110,12 @@
       <qty_available>208</qty_available>
       <qty_allocated>15</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>100.1</days_in_stock>
-      <inventory_age>18</inventory_age>
+      <days_in_stock>100.9</days_in_stock>
+      <inventory_age>19</inventory_age>
       <turnover_rate>5.93</turnover_rate>
-      <sales_30_day>16</sales_30_day>
+      <sales_30_day>15</sales_30_day>
       <sales_90_day>326</sales_90_day>
-      <weighted_daily_velocity>2.08</weighted_daily_velocity>
+      <weighted_daily_velocity>2.06</weighted_daily_velocity>
       <last_sale_date>2026-11-11</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -126,7 +126,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>2790</days_in_stock>
-      <inventory_age>69</inventory_age>
+      <inventory_age>70</inventory_age>
       <turnover_rate>0.26</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>4</sales_90_day>
@@ -141,12 +141,12 @@
       <qty_available>27</qty_available>
       <qty_allocated>6</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>64.8</days_in_stock>
-      <inventory_age>15</inventory_age>
-      <turnover_rate>5.9</turnover_rate>
-      <sales_30_day>9</sales_30_day>
-      <sales_90_day>48</sales_90_day>
-      <weighted_daily_velocity>0.42</weighted_daily_velocity>
+      <days_in_stock>72.5</days_in_stock>
+      <inventory_age>16</inventory_age>
+      <turnover_rate>5.65</turnover_rate>
+      <sales_30_day>7</sales_30_day>
+      <sales_90_day>46</sales_90_day>
+      <weighted_daily_velocity>0.37</weighted_daily_velocity>
       <last_sale_date>2026-11-14</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -156,27 +156,27 @@
       <qty_available>163</qty_available>
       <qty_allocated>19</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>47.6</days_in_stock>
-      <inventory_age>6</inventory_age>
-      <turnover_rate>9.74</turnover_rate>
-      <sales_30_day>60</sales_30_day>
-      <sales_90_day>437</sales_90_day>
-      <weighted_daily_velocity>3.43</weighted_daily_velocity>
+      <days_in_stock>47.9</days_in_stock>
+      <inventory_age>7</inventory_age>
+      <turnover_rate>9.69</turnover_rate>
+      <sales_30_day>59</sales_30_day>
+      <sales_90_day>435</sales_90_day>
+      <weighted_daily_velocity>3.4</weighted_daily_velocity>
       <last_sale_date>2026-11-23</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
     <item sku="PB-CHSS-0.5-LB" status="Optimal" alert="Good">
       <product_name>PB-CHSS-0.5-LB</product_name>
       <qty_on_hand>15</qty_on_hand>
-      <qty_available>11</qty_available>
-      <qty_allocated>4</qty_allocated>
+      <qty_available>10</qty_available>
+      <qty_allocated>5</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>22.8</days_in_stock>
-      <inventory_age>16</inventory_age>
-      <turnover_rate>17.03</turnover_rate>
+      <days_in_stock>21.7</days_in_stock>
+      <inventory_age>17</inventory_age>
+      <turnover_rate>15.95</turnover_rate>
       <sales_30_day>8</sales_30_day>
-      <sales_90_day>63</sales_90_day>
-      <weighted_daily_velocity>0.48</weighted_daily_velocity>
+      <sales_90_day>59</sales_90_day>
+      <weighted_daily_velocity>0.46</weighted_daily_velocity>
       <last_sale_date>2026-11-13</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -187,7 +187,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>90</days_in_stock>
-      <inventory_age>23</inventory_age>
+      <inventory_age>24</inventory_age>
       <turnover_rate>6.76</turnover_rate>
       <sales_30_day>1</sales_30_day>
       <sales_90_day>15</sales_90_day>
@@ -201,12 +201,12 @@
       <qty_available>160</qty_available>
       <qty_allocated>10</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>117.6</days_in_stock>
-      <inventory_age>14</inventory_age>
+      <days_in_stock>123.6</days_in_stock>
+      <inventory_age>15</inventory_age>
       <turnover_rate>3.48</turnover_rate>
-      <sales_30_day>33</sales_30_day>
+      <sales_30_day>29</sales_30_day>
       <sales_90_day>146</sales_90_day>
-      <weighted_daily_velocity>1.36</weighted_daily_velocity>
+      <weighted_daily_velocity>1.29</weighted_daily_velocity>
       <last_sale_date>2026-11-15</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -216,12 +216,12 @@
       <qty_available>18</qty_available>
       <qty_allocated>2</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>6.6</days_in_stock>
-      <inventory_age>8</inventory_age>
-      <turnover_rate>67.93</turnover_rate>
-      <sales_30_day>52</sales_30_day>
-      <sales_90_day>335</sales_90_day>
-      <weighted_daily_velocity>2.73</weighted_daily_velocity>
+      <days_in_stock>6.8</days_in_stock>
+      <inventory_age>9</inventory_age>
+      <turnover_rate>65.9</turnover_rate>
+      <sales_30_day>50</sales_30_day>
+      <sales_90_day>325</sales_90_day>
+      <weighted_daily_velocity>2.64</weighted_daily_velocity>
       <last_sale_date>2026-11-21</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -232,7 +232,7 @@
       <qty_allocated>4</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>26.5</days_in_stock>
-      <inventory_age>19</inventory_age>
+      <inventory_age>20</inventory_age>
       <turnover_rate>15.08</turnover_rate>
       <sales_30_day>38</sales_30_day>
       <sales_90_day>171</sales_90_day>
@@ -247,7 +247,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>132.6</days_in_stock>
-      <inventory_age>18</inventory_age>
+      <inventory_age>19</inventory_age>
       <turnover_rate>4.63</turnover_rate>
       <sales_30_day>1</sales_30_day>
       <sales_90_day>16</sales_90_day>
@@ -262,7 +262,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>23.5</days_in_stock>
-      <inventory_age>11</inventory_age>
+      <inventory_age>12</inventory_age>
       <turnover_rate>24.92</turnover_rate>
       <sales_30_day>24</sales_30_day>
       <sales_90_day>295</sales_90_day>
@@ -277,7 +277,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>720</days_in_stock>
-      <inventory_age>71</inventory_age>
+      <inventory_age>72</inventory_age>
       <turnover_rate>1.01</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>5</sales_90_day>
@@ -292,12 +292,12 @@
       <qty_available>6</qty_available>
       <qty_allocated>2</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>2.6</days_in_stock>
-      <inventory_age>11</inventory_age>
-      <turnover_rate>150.56</turnover_rate>
+      <days_in_stock>2.7</days_in_stock>
+      <inventory_age>12</inventory_age>
+      <turnover_rate>147.01</turnover_rate>
       <sales_30_day>39</sales_30_day>
-      <sales_90_day>297</sales_90_day>
-      <weighted_daily_velocity>2.3</weighted_daily_velocity>
+      <sales_90_day>290</sales_90_day>
+      <weighted_daily_velocity>2.26</weighted_daily_velocity>
       <last_sale_date>2026-11-18</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -323,7 +323,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>540</days_in_stock>
-      <inventory_age>89</inventory_age>
+      <inventory_age>90</inventory_age>
       <turnover_rate>1.35</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>5</sales_90_day>
@@ -334,11 +334,11 @@
     <item sku="PB-GRSC-10-LB" status="Overstock" alert="Warning">
       <product_name>PB-GRSC-10-LB</product_name>
       <qty_on_hand>595</qty_on_hand>
-      <qty_available>561</qty_available>
-      <qty_allocated>34</qty_allocated>
+      <qty_available>556</qty_available>
+      <qty_allocated>39</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>1577.8</days_in_stock>
-      <inventory_age>11</inventory_age>
+      <days_in_stock>1563.8</days_in_stock>
+      <inventory_age>12</inventory_age>
       <turnover_rate>0.25</turnover_rate>
       <sales_30_day>9</sales_30_day>
       <sales_90_day>37</sales_90_day>
@@ -352,12 +352,12 @@
       <qty_available>104</qty_available>
       <qty_allocated>3</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>160</days_in_stock>
-      <inventory_age>11</inventory_age>
-      <turnover_rate>3.87</turnover_rate>
+      <days_in_stock>161.4</days_in_stock>
+      <inventory_age>12</inventory_age>
+      <turnover_rate>3.83</turnover_rate>
       <sales_30_day>5</sales_30_day>
-      <sales_90_day>102</sales_90_day>
-      <weighted_daily_velocity>0.65</weighted_daily_velocity>
+      <sales_90_day>101</sales_90_day>
+      <weighted_daily_velocity>0.64</weighted_daily_velocity>
       <last_sale_date>2026-11-18</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -367,12 +367,12 @@
       <qty_available>-49</qty_available>
       <qty_allocated>150</qty_allocated>
       <qty_on_order>50</qty_on_order>
-      <days_in_stock>-23.8</days_in_stock>
-      <inventory_age>16</inventory_age>
-      <turnover_rate>14.01</turnover_rate>
+      <days_in_stock>-24</days_in_stock>
+      <inventory_age>17</inventory_age>
+      <turnover_rate>13.93</turnover_rate>
       <sales_30_day>7</sales_30_day>
-      <sales_90_day>349</sales_90_day>
-      <weighted_daily_velocity>2.06</weighted_daily_velocity>
+      <sales_90_day>347</sales_90_day>
+      <weighted_daily_velocity>2.04</weighted_daily_velocity>
       <last_sale_date>2026-11-13</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -382,12 +382,12 @@
       <qty_available>72</qty_available>
       <qty_allocated>8</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>21.6</days_in_stock>
-      <inventory_age>13</inventory_age>
-      <turnover_rate>15.97</turnover_rate>
+      <days_in_stock>22.4</days_in_stock>
+      <inventory_age>14</inventory_age>
+      <turnover_rate>14.9</turnover_rate>
       <sales_30_day>95</sales_30_day>
-      <sales_90_day>315</sales_90_day>
-      <weighted_daily_velocity>3.33</weighted_daily_velocity>
+      <sales_90_day>294</sales_90_day>
+      <weighted_daily_velocity>3.22</weighted_daily_velocity>
       <last_sale_date>2026-11-16</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -397,12 +397,12 @@
       <qty_available>17</qty_available>
       <qty_allocated>6</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>7.4</days_in_stock>
-      <inventory_age>10</inventory_age>
+      <days_in_stock>7.5</days_in_stock>
+      <inventory_age>11</inventory_age>
       <turnover_rate>53.43</turnover_rate>
-      <sales_30_day>37</sales_30_day>
+      <sales_30_day>35</sales_30_day>
       <sales_90_day>303</sales_90_day>
-      <weighted_daily_velocity>2.3</weighted_daily_velocity>
+      <weighted_daily_velocity>2.27</weighted_daily_velocity>
       <last_sale_date>2026-11-19</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -413,7 +413,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>705</days_in_stock>
-      <inventory_age>7</inventory_age>
+      <inventory_age>8</inventory_age>
       <turnover_rate>0.78</turnover_rate>
       <sales_30_day>1</sales_30_day>
       <sales_90_day>9</sales_90_day>
@@ -428,7 +428,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>128.6</days_in_stock>
-      <inventory_age>16</inventory_age>
+      <inventory_age>17</inventory_age>
       <turnover_rate>2.64</turnover_rate>
       <sales_30_day>5</sales_30_day>
       <sales_90_day>13</sales_90_day>
@@ -443,7 +443,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>3</days_in_stock>
-      <inventory_age>15</inventory_age>
+      <inventory_age>16</inventory_age>
       <turnover_rate>113.56</turnover_rate>
       <sales_30_day>11</sales_30_day>
       <sales_90_day>28</sales_90_day>
@@ -458,7 +458,7 @@
       <qty_allocated>5</qty_allocated>
       <qty_on_order>10</qty_on_order>
       <days_in_stock>-11.1</days_in_stock>
-      <inventory_age>25</inventory_age>
+      <inventory_age>26</inventory_age>
       <turnover_rate>206.83</turnover_rate>
       <sales_30_day>10</sales_30_day>
       <sales_90_day>51</sales_90_day>
@@ -473,7 +473,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>3420</days_in_stock>
-      <inventory_age>32</inventory_age>
+      <inventory_age>33</inventory_age>
       <turnover_rate>0.21</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>1</sales_90_day>
@@ -489,7 +489,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>302.4</days_in_stock>
-      <inventory_age>14</inventory_age>
+      <inventory_age>15</inventory_age>
       <turnover_rate>0.68</turnover_rate>
       <sales_30_day>6</sales_30_day>
       <sales_90_day>7</sales_90_day>
@@ -534,7 +534,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>1080</days_in_stock>
-      <inventory_age>81</inventory_age>
+      <inventory_age>82</inventory_age>
       <turnover_rate>0.68</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>2</sales_90_day>
@@ -550,7 +550,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>48.9</days_in_stock>
-      <inventory_age>24</inventory_age>
+      <inventory_age>25</inventory_age>
       <turnover_rate>11.88</turnover_rate>
       <sales_30_day>7</sales_30_day>
       <sales_90_day>82</sales_90_day>
@@ -565,7 +565,7 @@
       <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>38.8</days_in_stock>
-      <inventory_age>16</inventory_age>
+      <inventory_age>17</inventory_age>
       <turnover_rate>9.13</turnover_rate>
       <sales_30_day>8</sales_30_day>
       <sales_90_day>27</sales_90_day>
@@ -576,15 +576,15 @@
     <item sku="PG-ANGE-5-LB" status="Low Stock" alert="Warning">
       <product_name>PG-ANGE-5-LB</product_name>
       <qty_on_hand>4</qty_on_hand>
-      <qty_available>4</qty_available>
-      <qty_allocated>0</qty_allocated>
+      <qty_available>3</qty_available>
+      <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>11.3</days_in_stock>
-      <inventory_age>19</inventory_age>
+      <days_in_stock>8.9</days_in_stock>
+      <inventory_age>20</inventory_age>
       <turnover_rate>49.68</turnover_rate>
-      <sales_30_day>5</sales_30_day>
+      <sales_30_day>4</sales_30_day>
       <sales_90_day>49</sales_90_day>
-      <weighted_daily_velocity>0.36</weighted_daily_velocity>
+      <weighted_daily_velocity>0.34</weighted_daily_velocity>
       <last_sale_date>2026-11-10</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -595,7 +595,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>405</days_in_stock>
-      <inventory_age>18</inventory_age>
+      <inventory_age>19</inventory_age>
       <turnover_rate>0.45</turnover_rate>
       <sales_30_day>2</sales_30_day>
       <sales_90_day>2</sales_90_day>
@@ -611,7 +611,7 @@
       <qty_allocated>4</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>240</days_in_stock>
-      <inventory_age>20</inventory_age>
+      <inventory_age>21</inventory_age>
       <turnover_rate>1.3</turnover_rate>
       <sales_30_day>3</sales_30_day>
       <sales_90_day>9</sales_90_day>
@@ -625,12 +625,12 @@
       <qty_available>43</qty_available>
       <qty_allocated>3</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>79.8</days_in_stock>
-      <inventory_age>13</inventory_age>
+      <days_in_stock>82.3</days_in_stock>
+      <inventory_age>14</inventory_age>
       <turnover_rate>6.44</turnover_rate>
-      <sales_30_day>8</sales_30_day>
+      <sales_30_day>7</sales_30_day>
       <sales_90_day>73</sales_90_day>
-      <weighted_daily_velocity>0.54</weighted_daily_velocity>
+      <weighted_daily_velocity>0.52</weighted_daily_velocity>
       <last_sale_date>2026-11-16</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -641,7 +641,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>130</days_in_stock>
-      <inventory_age>15</inventory_age>
+      <inventory_age>16</inventory_age>
       <turnover_rate>4.68</turnover_rate>
       <sales_30_day>2</sales_30_day>
       <sales_90_day>30</sales_90_day>
@@ -656,7 +656,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>396</days_in_stock>
-      <inventory_age>32</inventory_age>
+      <inventory_age>33</inventory_age>
       <turnover_rate>1.84</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>5</sales_90_day>
@@ -671,7 +671,7 @@
       <qty_allocated>2</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>53.3</days_in_stock>
-      <inventory_age>22</inventory_age>
+      <inventory_age>23</inventory_age>
       <turnover_rate>9.73</turnover_rate>
       <sales_30_day>1</sales_30_day>
       <sales_90_day>24</sales_90_day>
@@ -686,12 +686,12 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>0</days_in_stock>
-      <inventory_age>91</inventory_age>
+      <inventory_age>999</inventory_age>
       <turnover_rate>0</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>0</sales_90_day>
       <weighted_daily_velocity>0</weighted_daily_velocity>
-      <last_sale_date>2026-08-30</last_sale_date>
+      <last_sale_date></last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
     <item sku="PG-DAGL-5-LB" status="Low Stock" alert="Critical">
@@ -700,12 +700,12 @@
       <qty_available>-23</qty_available>
       <qty_allocated>28</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>-18.2</days_in_stock>
-      <inventory_age>20</inventory_age>
-      <turnover_rate>181.69</turnover_rate>
+      <days_in_stock>-18.4</days_in_stock>
+      <inventory_age>21</inventory_age>
+      <turnover_rate>180.07</turnover_rate>
       <sales_30_day>1</sales_30_day>
-      <sales_90_day>224</sales_90_day>
-      <weighted_daily_velocity>1.26</weighted_daily_velocity>
+      <sales_90_day>222</sales_90_day>
+      <weighted_daily_velocity>1.25</weighted_daily_velocity>
       <last_sale_date>2026-11-09</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -716,11 +716,11 @@
       <qty_allocated>4</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>3</days_in_stock>
-      <inventory_age>13</inventory_age>
-      <turnover_rate>67.79</turnover_rate>
+      <inventory_age>14</inventory_age>
+      <turnover_rate>66.05</turnover_rate>
       <sales_30_day>22</sales_30_day>
-      <sales_90_day>117</sales_90_day>
-      <weighted_daily_velocity>1.02</weighted_daily_velocity>
+      <sales_90_day>114</sales_90_day>
+      <weighted_daily_velocity>1</weighted_daily_velocity>
       <last_sale_date>2026-11-16</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -731,7 +731,7 @@
       <qty_allocated>2</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>38.8</days_in_stock>
-      <inventory_age>11</inventory_age>
+      <inventory_age>12</inventory_age>
       <turnover_rate>7.84</turnover_rate>
       <sales_30_day>51</sales_30_day>
       <sales_90_day>116</sales_90_day>
@@ -746,7 +746,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>141.4</days_in_stock>
-      <inventory_age>45</inventory_age>
+      <inventory_age>46</inventory_age>
       <turnover_rate>5.16</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>14</sales_90_day>
@@ -760,12 +760,12 @@
       <qty_available>76</qty_available>
       <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>258.1</days_in_stock>
-      <inventory_age>23</inventory_age>
-      <turnover_rate>2.32</turnover_rate>
+      <days_in_stock>268.2</days_in_stock>
+      <inventory_age>24</inventory_age>
+      <turnover_rate>2.21</turnover_rate>
       <sales_30_day>3</sales_30_day>
-      <sales_90_day>44</sales_90_day>
-      <weighted_daily_velocity>0.29</weighted_daily_velocity>
+      <sales_90_day>42</sales_90_day>
+      <weighted_daily_velocity>0.28</weighted_daily_velocity>
       <last_sale_date>2026-11-06</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -776,7 +776,7 @@
       <qty_allocated>2</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>1260</days_in_stock>
-      <inventory_age>63</inventory_age>
+      <inventory_age>64</inventory_age>
       <turnover_rate>0.51</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>2</sales_90_day>
@@ -792,7 +792,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>8820</days_in_stock>
-      <inventory_age>37</inventory_age>
+      <inventory_age>38</inventory_age>
       <turnover_rate>0.08</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>1</sales_90_day>
@@ -807,7 +807,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>1680</days_in_stock>
-      <inventory_age>41</inventory_age>
+      <inventory_age>42</inventory_age>
       <turnover_rate>0.43</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>3</sales_90_day>
@@ -822,7 +822,7 @@
       <qty_allocated>10</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>65.2</days_in_stock>
-      <inventory_age>6</inventory_age>
+      <inventory_age>7</inventory_age>
       <turnover_rate>8.35</turnover_rate>
       <sales_30_day>7</sales_30_day>
       <sales_90_day>142</sales_90_day>
@@ -836,12 +836,12 @@
       <qty_available>116</qty_available>
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>509.3</days_in_stock>
-      <inventory_age>25</inventory_age>
-      <turnover_rate>1.33</turnover_rate>
+      <days_in_stock>535.4</days_in_stock>
+      <inventory_age>26</inventory_age>
+      <turnover_rate>1.26</turnover_rate>
       <sales_30_day>1</sales_30_day>
-      <sales_90_day>38</sales_90_day>
-      <weighted_daily_velocity>0.23</weighted_daily_velocity>
+      <sales_90_day>36</sales_90_day>
+      <weighted_daily_velocity>0.22</weighted_daily_velocity>
       <last_sale_date>2026-11-04</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -852,7 +852,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>46.7</days_in_stock>
-      <inventory_age>11</inventory_age>
+      <inventory_age>12</inventory_age>
       <turnover_rate>12.17</turnover_rate>
       <sales_30_day>2</sales_30_day>
       <sales_90_day>21</sales_90_day>
@@ -867,12 +867,12 @@
       <qty_available>23</qty_available>
       <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>6.9</days_in_stock>
-      <inventory_age>12</inventory_age>
-      <turnover_rate>74.01</turnover_rate>
-      <sales_30_day>54</sales_30_day>
-      <sales_90_day>438</sales_90_day>
-      <weighted_daily_velocity>3.33</weighted_daily_velocity>
+      <days_in_stock>7</days_in_stock>
+      <inventory_age>13</inventory_age>
+      <turnover_rate>73.34</turnover_rate>
+      <sales_30_day>53</sales_30_day>
+      <sales_90_day>434</sales_90_day>
+      <weighted_daily_velocity>3.29</weighted_daily_velocity>
       <last_sale_date>2026-11-17</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -899,7 +899,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>158.4</days_in_stock>
-      <inventory_age>12</inventory_age>
+      <inventory_age>13</inventory_age>
       <turnover_rate>3.69</turnover_rate>
       <sales_30_day>5</sales_30_day>
       <sales_90_day>60</sales_90_day>
@@ -913,11 +913,11 @@
       <qty_available>12</qty_available>
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>360</days_in_stock>
-      <inventory_age>53</inventory_age>
-      <turnover_rate>2.03</turnover_rate>
+      <days_in_stock>432</days_in_stock>
+      <inventory_age>54</inventory_age>
+      <turnover_rate>1.69</turnover_rate>
       <sales_30_day>0</sales_30_day>
-      <sales_90_day>6</sales_90_day>
+      <sales_90_day>5</sales_90_day>
       <weighted_daily_velocity>0.03</weighted_daily_velocity>
       <last_sale_date>2026-10-07</last_sale_date>
       <estimated_value>0</estimated_value>
@@ -929,7 +929,7 @@
       <qty_allocated>5</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>385.7</days_in_stock>
-      <inventory_age>11</inventory_age>
+      <inventory_age>12</inventory_age>
       <turnover_rate>0.73</turnover_rate>
       <sales_30_day>4</sales_30_day>
       <sales_90_day>9</sales_90_day>
@@ -974,7 +974,7 @@
       <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>360</days_in_stock>
-      <inventory_age>31</inventory_age>
+      <inventory_age>32</inventory_age>
       <turnover_rate>1.84</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>5</sales_90_day>
@@ -988,12 +988,12 @@
       <qty_available>41</qty_available>
       <qty_allocated>4</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>58.1</days_in_stock>
-      <inventory_age>13</inventory_age>
-      <turnover_rate>9.82</turnover_rate>
+      <days_in_stock>59</days_in_stock>
+      <inventory_age>14</inventory_age>
+      <turnover_rate>9.64</turnover_rate>
       <sales_30_day>6</sales_30_day>
-      <sales_90_day>109</sales_90_day>
-      <weighted_daily_velocity>0.71</weighted_daily_velocity>
+      <sales_90_day>107</sales_90_day>
+      <weighted_daily_velocity>0.69</weighted_daily_velocity>
       <last_sale_date>2026-11-16</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1003,12 +1003,12 @@
       <qty_available>11</qty_available>
       <qty_allocated>15</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>5.7</days_in_stock>
-      <inventory_age>11</inventory_age>
-      <turnover_rate>38.84</turnover_rate>
-      <sales_30_day>32</sales_30_day>
-      <sales_90_day>249</sales_90_day>
-      <weighted_daily_velocity>1.92</weighted_daily_velocity>
+      <days_in_stock>5.9</days_in_stock>
+      <inventory_age>12</inventory_age>
+      <turnover_rate>38.22</turnover_rate>
+      <sales_30_day>31</sales_30_day>
+      <sales_90_day>245</sales_90_day>
+      <weighted_daily_velocity>1.88</weighted_daily_velocity>
       <last_sale_date>2026-11-18</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1019,7 +1019,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>251.3</days_in_stock>
-      <inventory_age>22</inventory_age>
+      <inventory_age>23</inventory_age>
       <turnover_rate>2.72</turnover_rate>
       <sales_30_day>1</sales_30_day>
       <sales_90_day>45</sales_90_day>
@@ -1034,11 +1034,11 @@
       <qty_available>41</qty_available>
       <qty_allocated>2</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>119</days_in_stock>
-      <inventory_age>12</inventory_age>
-      <turnover_rate>5</turnover_rate>
+      <days_in_stock>121</days_in_stock>
+      <inventory_age>13</inventory_age>
+      <turnover_rate>4.9</turnover_rate>
       <sales_30_day>3</sales_30_day>
-      <sales_90_day>53</sales_90_day>
+      <sales_90_day>52</sales_90_day>
       <weighted_daily_velocity>0.34</weighted_daily_velocity>
       <last_sale_date>2026-11-17</last_sale_date>
       <estimated_value>0</estimated_value>
@@ -1050,7 +1050,7 @@
       <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>55.7</days_in_stock>
-      <inventory_age>11</inventory_age>
+      <inventory_age>12</inventory_age>
       <turnover_rate>6.45</turnover_rate>
       <sales_30_day>23</sales_30_day>
       <sales_90_day>70</sales_90_day>
@@ -1064,12 +1064,12 @@
       <qty_available>23</qty_available>
       <qty_allocated>3</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>9</days_in_stock>
-      <inventory_age>11</inventory_age>
+      <days_in_stock>9.3</days_in_stock>
+      <inventory_age>12</inventory_age>
       <turnover_rate>55.69</turnover_rate>
-      <sales_30_day>34</sales_30_day>
+      <sales_30_day>30</sales_30_day>
       <sales_90_day>357</sales_90_day>
-      <weighted_daily_velocity>2.55</weighted_daily_velocity>
+      <weighted_daily_velocity>2.48</weighted_daily_velocity>
       <last_sale_date>2026-11-18</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1080,7 +1080,7 @@
       <qty_allocated>2</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>106.1</days_in_stock>
-      <inventory_age>12</inventory_age>
+      <inventory_age>13</inventory_age>
       <turnover_rate>5.79</turnover_rate>
       <sales_30_day>13</sales_30_day>
       <sales_90_day>224</sales_90_day>
@@ -1094,11 +1094,11 @@
       <qty_available>80</qty_available>
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>342.9</days_in_stock>
-      <inventory_age>33</inventory_age>
-      <turnover_rate>2.13</turnover_rate>
+      <days_in_stock>351.2</days_in_stock>
+      <inventory_age>34</inventory_age>
+      <turnover_rate>2.08</turnover_rate>
       <sales_30_day>0</sales_30_day>
-      <sales_90_day>42</sales_90_day>
+      <sales_90_day>41</sales_90_day>
       <weighted_daily_velocity>0.23</weighted_daily_velocity>
       <last_sale_date>2026-10-27</last_sale_date>
       <estimated_value>0</estimated_value>
@@ -1109,12 +1109,12 @@
       <qty_available>191</qty_available>
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>106.4</days_in_stock>
-      <inventory_age>9</inventory_age>
-      <turnover_rate>5.78</turnover_rate>
+      <days_in_stock>108.5</days_in_stock>
+      <inventory_age>10</inventory_age>
+      <turnover_rate>5.65</turnover_rate>
       <sales_30_day>17</sales_30_day>
-      <sales_90_day>272</sales_90_day>
-      <weighted_daily_velocity>1.79</weighted_daily_velocity>
+      <sales_90_day>266</sales_90_day>
+      <weighted_daily_velocity>1.76</weighted_daily_velocity>
       <last_sale_date>2026-11-20</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1125,7 +1125,7 @@
       <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>54.3</days_in_stock>
-      <inventory_age>13</inventory_age>
+      <inventory_age>14</inventory_age>
       <turnover_rate>9.13</turnover_rate>
       <sales_30_day>6</sales_30_day>
       <sales_90_day>45</sales_90_day>
@@ -1139,12 +1139,12 @@
       <qty_available>316</qty_available>
       <qty_allocated>17</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>101</days_in_stock>
-      <inventory_age>9</inventory_age>
-      <turnover_rate>4.92</turnover_rate>
-      <sales_30_day>53</sales_30_day>
-      <sales_90_day>404</sales_90_day>
-      <weighted_daily_velocity>3.13</weighted_daily_velocity>
+      <days_in_stock>101.8</days_in_stock>
+      <inventory_age>10</inventory_age>
+      <turnover_rate>4.91</turnover_rate>
+      <sales_30_day>52</sales_30_day>
+      <sales_90_day>403</sales_90_day>
+      <weighted_daily_velocity>3.11</weighted_daily_velocity>
       <last_sale_date>2026-11-20</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1154,12 +1154,12 @@
       <qty_available>23</qty_available>
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>101</days_in_stock>
-      <inventory_age>8</inventory_age>
-      <turnover_rate>4.58</turnover_rate>
+      <days_in_stock>103.5</days_in_stock>
+      <inventory_age>9</inventory_age>
+      <turnover_rate>4.41</turnover_rate>
       <sales_30_day>5</sales_30_day>
-      <sales_90_day>26</sales_90_day>
-      <weighted_daily_velocity>0.23</weighted_daily_velocity>
+      <sales_90_day>25</sales_90_day>
+      <weighted_daily_velocity>0.22</weighted_daily_velocity>
       <last_sale_date>2026-11-21</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1170,7 +1170,7 @@
       <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>660</days_in_stock>
-      <inventory_age>14</inventory_age>
+      <inventory_age>15</inventory_age>
       <turnover_rate>0.53</turnover_rate>
       <sales_30_day>1</sales_30_day>
       <sales_90_day>3</sales_90_day>
@@ -1184,12 +1184,12 @@
       <qty_available>9</qty_available>
       <qty_allocated>4</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>18.4</days_in_stock>
-      <inventory_age>11</inventory_age>
-      <turnover_rate>21.84</turnover_rate>
+      <days_in_stock>18.8</days_in_stock>
+      <inventory_age>12</inventory_age>
+      <turnover_rate>21.21</turnover_rate>
       <sales_30_day>6</sales_30_day>
-      <sales_90_day>70</sales_90_day>
-      <weighted_daily_velocity>0.49</weighted_daily_velocity>
+      <sales_90_day>68</sales_90_day>
+      <weighted_daily_velocity>0.48</weighted_daily_velocity>
       <last_sale_date>2026-11-18</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1200,7 +1200,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>887.1</days_in_stock>
-      <inventory_age>15</inventory_age>
+      <inventory_age>16</inventory_age>
       <turnover_rate>0.47</turnover_rate>
       <sales_30_day>2</sales_30_day>
       <sales_90_day>8</sales_90_day>
@@ -1215,7 +1215,7 @@
       <qty_allocated>34</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>-191.2</days_in_stock>
-      <inventory_age>61</inventory_age>
+      <inventory_age>62</inventory_age>
       <turnover_rate>129.78</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>32</sales_90_day>
@@ -1229,12 +1229,12 @@
       <qty_available>580</qty_available>
       <qty_allocated>2</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>109.1</days_in_stock>
-      <inventory_age>6</inventory_age>
-      <turnover_rate>5.27</turnover_rate>
-      <sales_30_day>67</sales_30_day>
-      <sales_90_day>756</sales_90_day>
-      <weighted_daily_velocity>5.32</weighted_daily_velocity>
+      <days_in_stock>112.9</days_in_stock>
+      <inventory_age>7</inventory_age>
+      <turnover_rate>5.23</turnover_rate>
+      <sales_30_day>58</sales_30_day>
+      <sales_90_day>751</sales_90_day>
+      <weighted_daily_velocity>5.14</weighted_daily_velocity>
       <last_sale_date>2026-11-23</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1244,12 +1244,12 @@
       <qty_available>250</qty_available>
       <qty_allocated>4</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>66.3</days_in_stock>
-      <inventory_age>8</inventory_age>
-      <turnover_rate>9.21</turnover_rate>
+      <days_in_stock>68.6</days_in_stock>
+      <inventory_age>9</inventory_age>
+      <turnover_rate>8.85</turnover_rate>
       <sales_30_day>34</sales_30_day>
-      <sales_90_day>577</sales_90_day>
-      <weighted_daily_velocity>3.77</weighted_daily_velocity>
+      <sales_90_day>554</sales_90_day>
+      <weighted_daily_velocity>3.64</weighted_daily_velocity>
       <last_sale_date>2026-11-21</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1260,7 +1260,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>19.7</days_in_stock>
-      <inventory_age>21</inventory_age>
+      <inventory_age>22</inventory_age>
       <turnover_rate>23.17</turnover_rate>
       <sales_30_day>8</sales_30_day>
       <sales_90_day>40</sales_90_day>
@@ -1274,12 +1274,12 @@
       <qty_available>48</qty_available>
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>120</days_in_stock>
-      <inventory_age>10</inventory_age>
-      <turnover_rate>4.56</turnover_rate>
+      <days_in_stock>123.4</days_in_stock>
+      <inventory_age>11</inventory_age>
+      <turnover_rate>4.39</turnover_rate>
       <sales_30_day>6</sales_30_day>
-      <sales_90_day>54</sales_90_day>
-      <weighted_daily_velocity>0.4</weighted_daily_velocity>
+      <sales_90_day>52</sales_90_day>
+      <weighted_daily_velocity>0.39</weighted_daily_velocity>
       <last_sale_date>2026-11-19</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1289,12 +1289,12 @@
       <qty_available>47</qty_available>
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>63.6</days_in_stock>
-      <inventory_age>18</inventory_age>
-      <turnover_rate>11.22</turnover_rate>
+      <days_in_stock>66.1</days_in_stock>
+      <inventory_age>19</inventory_age>
+      <turnover_rate>10.79</turnover_rate>
       <sales_30_day>1</sales_30_day>
-      <sales_90_day>130</sales_90_day>
-      <weighted_daily_velocity>0.74</weighted_daily_velocity>
+      <sales_90_day>125</sales_90_day>
+      <weighted_daily_velocity>0.71</weighted_daily_velocity>
       <last_sale_date>2026-11-11</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1304,12 +1304,12 @@
       <qty_available>32</qty_available>
       <qty_allocated>2</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>48.8</days_in_stock>
-      <inventory_age>18</inventory_age>
-      <turnover_rate>11.57</turnover_rate>
+      <days_in_stock>51</days_in_stock>
+      <inventory_age>19</inventory_age>
+      <turnover_rate>10.97</turnover_rate>
       <sales_30_day>7</sales_30_day>
-      <sales_90_day>97</sales_90_day>
-      <weighted_daily_velocity>0.66</weighted_daily_velocity>
+      <sales_90_day>92</sales_90_day>
+      <weighted_daily_velocity>0.63</weighted_daily_velocity>
       <last_sale_date>2026-11-11</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1320,7 +1320,7 @@
       <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>368.9</days_in_stock>
-      <inventory_age>14</inventory_age>
+      <inventory_age>15</inventory_age>
       <turnover_rate>1.58</turnover_rate>
       <sales_30_day>4</sales_30_day>
       <sales_90_day>49</sales_90_day>
@@ -1335,7 +1335,7 @@
       <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>369.2</days_in_stock>
-      <inventory_age>8</inventory_age>
+      <inventory_age>9</inventory_age>
       <turnover_rate>1.65</turnover_rate>
       <sales_30_day>2</sales_30_day>
       <sales_90_day>33</sales_90_day>
@@ -1350,7 +1350,7 @@
       <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>93.7</days_in_stock>
-      <inventory_age>20</inventory_age>
+      <inventory_age>21</inventory_age>
       <turnover_rate>6.66</turnover_rate>
       <sales_30_day>3</sales_30_day>
       <sales_90_day>64</sales_90_day>
@@ -1364,12 +1364,12 @@
       <qty_available>131</qty_available>
       <qty_allocated>2</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>66.4</days_in_stock>
-      <inventory_age>9</inventory_age>
-      <turnover_rate>8.9</turnover_rate>
-      <sales_30_day>21</sales_30_day>
-      <sales_90_day>292</sales_90_day>
-      <weighted_daily_velocity>1.97</weighted_daily_velocity>
+      <days_in_stock>68.7</days_in_stock>
+      <inventory_age>10</inventory_age>
+      <turnover_rate>8.63</turnover_rate>
+      <sales_30_day>20</sales_30_day>
+      <sales_90_day>283</sales_90_day>
+      <weighted_daily_velocity>1.91</weighted_daily_velocity>
       <last_sale_date>2026-11-20</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1380,7 +1380,7 @@
       <qty_allocated>2</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>196.1</days_in_stock>
-      <inventory_age>9</inventory_age>
+      <inventory_age>10</inventory_age>
       <turnover_rate>2.83</turnover_rate>
       <sales_30_day>4</sales_30_day>
       <sales_90_day>44</sales_90_day>
@@ -1394,12 +1394,12 @@
       <qty_available>53</qty_available>
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>43.8</days_in_stock>
-      <inventory_age>10</inventory_age>
-      <turnover_rate>11.4</turnover_rate>
+      <days_in_stock>44.2</days_in_stock>
+      <inventory_age>11</inventory_age>
+      <turnover_rate>11.25</turnover_rate>
       <sales_30_day>23</sales_30_day>
-      <sales_90_day>149</sales_90_day>
-      <weighted_daily_velocity>1.21</weighted_daily_velocity>
+      <sales_90_day>147</sales_90_day>
+      <weighted_daily_velocity>1.2</weighted_daily_velocity>
       <last_sale_date>2026-11-19</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1409,12 +1409,12 @@
       <qty_available>79</qty_available>
       <qty_allocated>5</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>28.2</days_in_stock>
-      <inventory_age>13</inventory_age>
-      <turnover_rate>20.42</turnover_rate>
+      <days_in_stock>28.9</days_in_stock>
+      <inventory_age>14</inventory_age>
+      <turnover_rate>19.84</turnover_rate>
       <sales_30_day>27</sales_30_day>
-      <sales_90_day>423</sales_90_day>
-      <weighted_daily_velocity>2.8</weighted_daily_velocity>
+      <sales_90_day>411</sales_90_day>
+      <weighted_daily_velocity>2.73</weighted_daily_velocity>
       <last_sale_date>2026-11-16</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1424,12 +1424,12 @@
       <qty_available>73</qty_available>
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>38.6</days_in_stock>
-      <inventory_age>10</inventory_age>
-      <turnover_rate>14.39</turnover_rate>
+      <days_in_stock>38.8</days_in_stock>
+      <inventory_age>11</inventory_age>
+      <turnover_rate>14.33</turnover_rate>
       <sales_30_day>27</sales_30_day>
-      <sales_90_day>259</sales_90_day>
-      <weighted_daily_velocity>1.89</weighted_daily_velocity>
+      <sales_90_day>258</sales_90_day>
+      <weighted_daily_velocity>1.88</weighted_daily_velocity>
       <last_sale_date>2026-11-19</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1440,7 +1440,7 @@
       <qty_allocated>13</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>32.7</days_in_stock>
-      <inventory_age>10</inventory_age>
+      <inventory_age>11</inventory_age>
       <turnover_rate>11.54</turnover_rate>
       <sales_30_day>16</sales_30_day>
       <sales_90_day>128</sales_90_day>
@@ -1455,7 +1455,7 @@
       <qty_allocated>10</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>144</days_in_stock>
-      <inventory_age>20</inventory_age>
+      <inventory_age>21</inventory_age>
       <turnover_rate>3.12</turnover_rate>
       <sales_30_day>9</sales_30_day>
       <sales_90_day>63</sales_90_day>
@@ -1469,12 +1469,12 @@
       <qty_available>70</qty_available>
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>104.1</days_in_stock>
-      <inventory_age>29</inventory_age>
+      <days_in_stock>115.6</days_in_stock>
+      <inventory_age>30</inventory_age>
       <turnover_rate>5.62</turnover_rate>
-      <sales_30_day>8</sales_30_day>
+      <sales_30_day>4</sales_30_day>
       <sales_90_day>97</sales_90_day>
-      <weighted_daily_velocity>0.67</weighted_daily_velocity>
+      <weighted_daily_velocity>0.61</weighted_daily_velocity>
       <last_sale_date>2026-10-31</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1484,12 +1484,12 @@
       <qty_available>5</qty_available>
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>15.5</days_in_stock>
-      <inventory_age>22</inventory_age>
+      <days_in_stock>16.4</days_in_stock>
+      <inventory_age>23</inventory_age>
       <turnover_rate>34.88</turnover_rate>
-      <sales_30_day>5</sales_30_day>
+      <sales_30_day>4</sales_30_day>
       <sales_90_day>43</sales_90_day>
-      <weighted_daily_velocity>0.32</weighted_daily_velocity>
+      <weighted_daily_velocity>0.31</weighted_daily_velocity>
       <last_sale_date>2026-11-07</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1500,7 +1500,7 @@
       <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>100.8</days_in_stock>
-      <inventory_age>22</inventory_age>
+      <inventory_age>23</inventory_age>
       <turnover_rate>5.95</turnover_rate>
       <sales_30_day>1</sales_30_day>
       <sales_90_day>22</sales_90_day>
@@ -1511,15 +1511,15 @@
     <item sku="W-ENCA-0.25-LB" status="Overstock" alert="Warning">
       <product_name>W-ENCA-0.25-LB</product_name>
       <qty_on_hand>91</qty_on_hand>
-      <qty_available>77</qty_available>
-      <qty_allocated>14</qty_allocated>
+      <qty_available>76</qty_available>
+      <qty_allocated>15</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>155.7</days_in_stock>
-      <inventory_age>10</inventory_age>
+      <days_in_stock>159.1</days_in_stock>
+      <inventory_age>11</inventory_age>
       <turnover_rate>2.36</turnover_rate>
-      <sales_30_day>12</sales_30_day>
+      <sales_30_day>11</sales_30_day>
       <sales_90_day>53</sales_90_day>
-      <weighted_daily_velocity>0.49</weighted_daily_velocity>
+      <weighted_daily_velocity>0.48</weighted_daily_velocity>
       <last_sale_date>2026-11-19</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1530,7 +1530,7 @@
       <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>60.7</days_in_stock>
-      <inventory_age>20</inventory_age>
+      <inventory_age>21</inventory_age>
       <turnover_rate>3.29</turnover_rate>
       <sales_30_day>83</sales_30_day>
       <sales_90_day>95</sales_90_day>
@@ -1545,7 +1545,7 @@
       <qty_allocated>6</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>137.1</days_in_stock>
-      <inventory_age>20</inventory_age>
+      <inventory_age>21</inventory_age>
       <turnover_rate>2.77</turnover_rate>
       <sales_30_day>2</sales_30_day>
       <sales_90_day>15</sales_90_day>
@@ -1556,15 +1556,15 @@
     <item sku="W-ESCA-0.25-LB" status="Optimal" alert="Good">
       <product_name>W-ESCA-0.25-LB</product_name>
       <qty_on_hand>539</qty_on_hand>
-      <qty_available>453</qty_available>
-      <qty_allocated>86</qty_allocated>
+      <qty_available>443</qty_available>
+      <qty_allocated>96</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>18.1</days_in_stock>
-      <inventory_age>6</inventory_age>
-      <turnover_rate>17.21</turnover_rate>
-      <sales_30_day>740</sales_30_day>
-      <sales_90_day>2287</sales_90_day>
-      <weighted_daily_velocity>25.04</weighted_daily_velocity>
+      <days_in_stock>18</days_in_stock>
+      <inventory_age>7</inventory_age>
+      <turnover_rate>17.12</turnover_rate>
+      <sales_30_day>716</sales_30_day>
+      <sales_90_day>2275</sales_90_day>
+      <weighted_daily_velocity>24.57</weighted_daily_velocity>
       <last_sale_date>2026-11-23</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1574,12 +1574,12 @@
       <qty_available>7</qty_available>
       <qty_allocated>52</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>20.3</days_in_stock>
-      <inventory_age>16</inventory_age>
-      <turnover_rate>3.02</turnover_rate>
-      <sales_30_day>6</sales_30_day>
-      <sales_90_day>44</sales_90_day>
-      <weighted_daily_velocity>0.34</weighted_daily_velocity>
+      <days_in_stock>27.4</days_in_stock>
+      <inventory_age>17</inventory_age>
+      <turnover_rate>2.96</turnover_rate>
+      <sales_30_day>1</sales_30_day>
+      <sales_90_day>43</sales_90_day>
+      <weighted_daily_velocity>0.26</weighted_daily_velocity>
       <last_sale_date>2026-11-13</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1590,7 +1590,7 @@
       <qty_allocated>15</qty_allocated>
       <qty_on_order>40</qty_on_order>
       <days_in_stock>-8.6</days_in_stock>
-      <inventory_age>15</inventory_age>
+      <inventory_age>16</inventory_age>
       <turnover_rate>279.83</turnover_rate>
       <sales_30_day>45</sales_30_day>
       <sales_90_day>138</sales_90_day>
@@ -1604,27 +1604,27 @@
       <qty_available>-1</qty_available>
       <qty_allocated>8</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>-5</days_in_stock>
-      <inventory_age>11</inventory_age>
-      <turnover_rate>15.64</turnover_rate>
+      <days_in_stock>-5.1</days_in_stock>
+      <inventory_age>12</inventory_age>
+      <turnover_rate>15.06</turnover_rate>
       <sales_30_day>3</sales_30_day>
-      <sales_90_day>27</sales_90_day>
-      <weighted_daily_velocity>0.2</weighted_daily_velocity>
+      <sales_90_day>26</sales_90_day>
+      <weighted_daily_velocity>0.19</weighted_daily_velocity>
       <last_sale_date>2026-11-18</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
     <item sku="W-LUSU-0.25-LB" status="Low Stock" alert="Critical">
       <product_name>W-LUSU-0.25-LB</product_name>
       <qty_on_hand>7</qty_on_hand>
-      <qty_available>-6</qty_available>
-      <qty_allocated>13</qty_allocated>
+      <qty_available>-14</qty_available>
+      <qty_allocated>21</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>-3</days_in_stock>
-      <inventory_age>11</inventory_age>
-      <turnover_rate>110.08</turnover_rate>
-      <sales_30_day>58</sales_30_day>
-      <sales_90_day>190</sales_90_day>
-      <weighted_daily_velocity>2.02</weighted_daily_velocity>
+      <days_in_stock>-7</days_in_stock>
+      <inventory_age>12</inventory_age>
+      <turnover_rate>109.5</turnover_rate>
+      <sales_30_day>57</sales_30_day>
+      <sales_90_day>189</sales_90_day>
+      <weighted_daily_velocity>2</weighted_daily_velocity>
       <last_sale_date>2026-11-18</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1635,7 +1635,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>6.7</days_in_stock>
-      <inventory_age>12</inventory_age>
+      <inventory_age>13</inventory_age>
       <turnover_rate>76.24</turnover_rate>
       <sales_30_day>41</sales_30_day>
       <sales_90_day>282</sales_90_day>
@@ -1649,12 +1649,12 @@
       <qty_available>-32</qty_available>
       <qty_allocated>50</qty_allocated>
       <qty_on_order>17</qty_on_order>
-      <days_in_stock>-10.7</days_in_stock>
-      <inventory_age>16</inventory_age>
+      <days_in_stock>-11.5</days_in_stock>
+      <inventory_age>17</inventory_age>
       <turnover_rate>61.51</turnover_rate>
-      <sales_30_day>88</sales_30_day>
+      <sales_30_day>76</sales_30_day>
       <sales_90_day>273</sales_90_day>
-      <weighted_daily_velocity>2.98</weighted_daily_velocity>
+      <weighted_daily_velocity>2.78</weighted_daily_velocity>
       <last_sale_date>2026-11-13</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1664,12 +1664,12 @@
       <qty_available>98</qty_available>
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>93.8</days_in_stock>
-      <inventory_age>28</inventory_age>
+      <days_in_stock>96.9</days_in_stock>
+      <inventory_age>29</inventory_age>
       <turnover_rate>3.56</turnover_rate>
-      <sales_30_day>34</sales_30_day>
+      <sales_30_day>32</sales_30_day>
       <sales_90_day>86</sales_90_day>
-      <weighted_daily_velocity>1.04</weighted_daily_velocity>
+      <weighted_daily_velocity>1.01</weighted_daily_velocity>
       <last_sale_date>2026-11-01</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1680,7 +1680,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>112.5</days_in_stock>
-      <inventory_age>52</inventory_age>
+      <inventory_age>53</inventory_age>
       <turnover_rate>6.49</turnover_rate>
       <sales_30_day>0</sales_30_day>
       <sales_90_day>8</sales_90_day>
@@ -1696,7 +1696,7 @@
       <qty_allocated>4</qty_allocated>
       <qty_on_order>4</qty_on_order>
       <days_in_stock>-2.1</days_in_stock>
-      <inventory_age>19</inventory_age>
+      <inventory_age>20</inventory_age>
       <turnover_rate>78.41</turnover_rate>
       <sales_30_day>9</sales_30_day>
       <sales_90_day>58</sales_90_day>
@@ -1711,7 +1711,7 @@
       <qty_allocated>4</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>-16.4</days_in_stock>
-      <inventory_age>14</inventory_age>
+      <inventory_age>15</inventory_age>
       <turnover_rate>26.36</turnover_rate>
       <sales_30_day>3</sales_30_day>
       <sales_90_day>13</sales_90_day>
@@ -1725,11 +1725,11 @@
       <qty_available>10</qty_available>
       <qty_allocated>3</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>26.9</days_in_stock>
-      <inventory_age>14</inventory_age>
-      <turnover_rate>14.35</turnover_rate>
+      <days_in_stock>27.3</days_in_stock>
+      <inventory_age>15</inventory_age>
+      <turnover_rate>14.04</turnover_rate>
       <sales_30_day>7</sales_30_day>
-      <sales_90_day>46</sales_90_day>
+      <sales_90_day>45</sales_90_day>
       <weighted_daily_velocity>0.37</weighted_daily_velocity>
       <last_sale_date>2026-11-15</last_sale_date>
       <estimated_value>0</estimated_value>
@@ -1741,7 +1741,7 @@
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>11</days_in_stock>
-      <inventory_age>7</inventory_age>
+      <inventory_age>8</inventory_age>
       <turnover_rate>33.8</turnover_rate>
       <sales_30_day>8</sales_30_day>
       <sales_90_day>25</sales_90_day>
@@ -1756,7 +1756,7 @@
       <qty_allocated>3</qty_allocated>
       <qty_on_order>10</qty_on_order>
       <days_in_stock>2.9</days_in_stock>
-      <inventory_age>15</inventory_age>
+      <inventory_age>16</inventory_age>
       <turnover_rate>108.49</turnover_rate>
       <sales_30_day>31</sales_30_day>
       <sales_90_day>214</sales_90_day>
@@ -1771,11 +1771,11 @@
       <qty_allocated>89</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>-3.8</days_in_stock>
-      <inventory_age>6</inventory_age>
-      <turnover_rate>72.31</turnover_rate>
-      <sales_30_day>260</sales_30_day>
-      <sales_90_day>945</sales_90_day>
-      <weighted_daily_velocity>9.58</weighted_daily_velocity>
+      <inventory_age>7</inventory_age>
+      <turnover_rate>72.01</turnover_rate>
+      <sales_30_day>255</sales_30_day>
+      <sales_90_day>941</sales_90_day>
+      <weighted_daily_velocity>9.48</weighted_daily_velocity>
       <last_sale_date>2026-11-23</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1785,12 +1785,12 @@
       <qty_available>967</qty_available>
       <qty_allocated>2</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>213.6</days_in_stock>
-      <inventory_age>13</inventory_age>
-      <turnover_rate>2.24</turnover_rate>
+      <days_in_stock>225.2</days_in_stock>
+      <inventory_age>14</inventory_age>
+      <turnover_rate>2.07</turnover_rate>
       <sales_30_day>93</sales_30_day>
-      <sales_90_day>536</sales_90_day>
-      <weighted_daily_velocity>4.53</weighted_daily_velocity>
+      <sales_90_day>494</sales_90_day>
+      <weighted_daily_velocity>4.29</weighted_daily_velocity>
       <last_sale_date>2026-11-16</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1830,12 +1830,12 @@
       <qty_available>123</qty_available>
       <qty_allocated>4</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>131.8</days_in_stock>
-      <inventory_age>10</inventory_age>
+      <days_in_stock>134.2</days_in_stock>
+      <inventory_age>11</inventory_age>
       <turnover_rate>4.79</turnover_rate>
-      <sales_30_day>6</sales_30_day>
+      <sales_30_day>5</sales_30_day>
       <sales_90_day>150</sales_90_day>
-      <weighted_daily_velocity>0.93</weighted_daily_velocity>
+      <weighted_daily_velocity>0.92</weighted_daily_velocity>
       <last_sale_date>2026-11-19</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1845,12 +1845,12 @@
       <qty_available>80</qty_available>
       <qty_allocated>15</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>72.4</days_in_stock>
-      <inventory_age>9</inventory_age>
+      <days_in_stock>73.5</days_in_stock>
+      <inventory_age>10</inventory_age>
       <turnover_rate>4.65</turnover_rate>
-      <sales_30_day>30</sales_30_day>
+      <sales_30_day>29</sales_30_day>
       <sales_90_day>109</sales_90_day>
-      <weighted_daily_velocity>1.11</weighted_daily_velocity>
+      <weighted_daily_velocity>1.09</weighted_daily_velocity>
       <last_sale_date>2026-11-20</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1860,12 +1860,12 @@
       <qty_available>-7</qty_available>
       <qty_allocated>8</qty_allocated>
       <qty_on_order>120</qty_on_order>
-      <days_in_stock>-2.7</days_in_stock>
-      <inventory_age>18</inventory_age>
-      <turnover_rate>1476.22</turnover_rate>
-      <sales_30_day>36</sales_30_day>
-      <sales_90_day>364</sales_90_day>
-      <weighted_daily_velocity>2.62</weighted_daily_velocity>
+      <days_in_stock>-3</days_in_stock>
+      <inventory_age>19</inventory_age>
+      <turnover_rate>1468.11</turnover_rate>
+      <sales_30_day>20</sales_30_day>
+      <sales_90_day>362</sales_90_day>
+      <weighted_daily_velocity>2.34</weighted_daily_velocity>
       <last_sale_date>2026-11-11</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1875,12 +1875,12 @@
       <qty_available>14</qty_available>
       <qty_allocated>4</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>18.3</days_in_stock>
-      <inventory_age>17</inventory_age>
+      <days_in_stock>19.1</days_in_stock>
+      <inventory_age>18</inventory_age>
       <turnover_rate>26.36</turnover_rate>
-      <sales_30_day>7</sales_30_day>
+      <sales_30_day>5</sales_30_day>
       <sales_90_day>117</sales_90_day>
-      <weighted_daily_velocity>0.77</weighted_daily_velocity>
+      <weighted_daily_velocity>0.73</weighted_daily_velocity>
       <last_sale_date>2026-11-12</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1890,12 +1890,12 @@
       <qty_available>49</qty_available>
       <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>117.6</days_in_stock>
-      <inventory_age>37</inventory_age>
-      <turnover_rate>6.21</turnover_rate>
+      <days_in_stock>119.2</days_in_stock>
+      <inventory_age>38</inventory_age>
+      <turnover_rate>6.12</turnover_rate>
       <sales_30_day>0</sales_30_day>
-      <sales_90_day>75</sales_90_day>
-      <weighted_daily_velocity>0.42</weighted_daily_velocity>
+      <sales_90_day>74</sales_90_day>
+      <weighted_daily_velocity>0.41</weighted_daily_velocity>
       <last_sale_date>2026-10-23</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1906,26 +1906,26 @@
       <qty_allocated>51</qty_allocated>
       <qty_on_order>20</qty_on_order>
       <days_in_stock>-1.8</days_in_stock>
-      <inventory_age>13</inventory_age>
-      <turnover_rate>131.35</turnover_rate>
-      <sales_30_day>124</sales_30_day>
-      <sales_90_day>1166</sales_90_day>
-      <weighted_daily_velocity>8.54</weighted_daily_velocity>
+      <inventory_age>14</inventory_age>
+      <turnover_rate>129.78</turnover_rate>
+      <sales_30_day>121</sales_30_day>
+      <sales_90_day>1152</sales_90_day>
+      <weighted_daily_velocity>8.42</weighted_daily_velocity>
       <last_sale_date>2026-11-16</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
     <item sku="WB-SD-0.5-LB" status="Optimal" alert="Good">
       <product_name>WB-SD-0.5-LB</product_name>
       <qty_on_hand>56</qty_on_hand>
-      <qty_available>49</qty_available>
-      <qty_allocated>7</qty_allocated>
+      <qty_available>47</qty_available>
+      <qty_allocated>9</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>27.1</days_in_stock>
-      <inventory_age>11</inventory_age>
-      <turnover_rate>17.53</turnover_rate>
-      <sales_30_day>28</sales_30_day>
-      <sales_90_day>242</sales_90_day>
-      <weighted_daily_velocity>1.81</weighted_daily_velocity>
+      <days_in_stock>26.8</days_in_stock>
+      <inventory_age>12</inventory_age>
+      <turnover_rate>17.45</turnover_rate>
+      <sales_30_day>25</sales_30_day>
+      <sales_90_day>241</sales_90_day>
+      <weighted_daily_velocity>1.76</weighted_daily_velocity>
       <last_sale_date>2026-11-18</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1936,11 +1936,11 @@
       <qty_allocated>11</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>-1.8</days_in_stock>
-      <inventory_age>6</inventory_age>
+      <inventory_age>7</inventory_age>
       <turnover_rate>139.05</turnover_rate>
-      <sales_30_day>52</sales_30_day>
+      <sales_30_day>50</sales_30_day>
       <sales_90_day>240</sales_90_day>
-      <weighted_daily_velocity>2.2</weighted_daily_velocity>
+      <weighted_daily_velocity>2.17</weighted_daily_velocity>
       <last_sale_date>2026-11-23</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1951,11 +1951,11 @@
       <qty_allocated>3</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>0</days_in_stock>
-      <inventory_age>10</inventory_age>
+      <inventory_age>11</inventory_age>
       <turnover_rate>601.57</turnover_rate>
-      <sales_30_day>106</sales_30_day>
+      <sales_30_day>101</sales_30_day>
       <sales_90_day>445</sales_90_day>
-      <weighted_daily_velocity>4.24</weighted_daily_velocity>
+      <weighted_daily_velocity>4.16</weighted_daily_velocity>
       <last_sale_date>2026-11-19</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1965,12 +1965,12 @@
       <qty_available>143</qty_available>
       <qty_allocated>7</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>173.9</days_in_stock>
-      <inventory_age>7</inventory_age>
-      <turnover_rate>2.87</turnover_rate>
-      <sales_30_day>14</sales_30_day>
-      <sales_90_day>106</sales_90_day>
-      <weighted_daily_velocity>0.82</weighted_daily_velocity>
+      <days_in_stock>212.7</days_in_stock>
+      <inventory_age>8</inventory_age>
+      <turnover_rate>2.3</turnover_rate>
+      <sales_30_day>12</sales_30_day>
+      <sales_90_day>85</sales_90_day>
+      <weighted_daily_velocity>0.67</weighted_daily_velocity>
       <last_sale_date>2026-11-22</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
