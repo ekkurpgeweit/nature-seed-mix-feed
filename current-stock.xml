@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<current_stock generated_at="2026-12-17T18:19:45.368Z" sales_channel="woocommerce" feed_last_updated="2026-12-17">
+<current_stock generated_at="2026-12-17T22:45:32.257Z" sales_channel="woocommerce" feed_last_updated="2026-12-17">
   <summary>
-    <total_skus>122</total_skus>
-    <total_value>7105</total_value>
-    <low_stock_count>24</low_stock_count>
+    <total_skus>119</total_skus>
+    <total_value>7042</total_value>
+    <low_stock_count>22</low_stock_count>
     <overstock_count>54</overstock_count>
-    <no_sales_count>8</no_sales_count>
+    <no_sales_count>7</no_sales_count>
     <new_count>0</new_count>
     <discontinued_count>11</discontinued_count>
-    <critical_alerts>18</critical_alerts>
+    <critical_alerts>16</critical_alerts>
     <warning_alerts>60</warning_alerts>
-    <avg_turnover_rate>103.67</avg_turnover_rate>
+    <avg_turnover_rate>71.82</avg_turnover_rate>
   </summary>
   <items>
     <item sku="2750AL-A" status="Overstock" alert="Warning">
@@ -152,17 +152,17 @@
     </item>
     <item sku="PB-CHIX-5-LB" status="Optimal" alert="Good">
       <product_name>PB-CHIX-5-LB</product_name>
-      <qty_on_hand>125</qty_on_hand>
+      <qty_on_hand>124</qty_on_hand>
       <qty_available>124</qty_available>
-      <qty_allocated>1</qty_allocated>
+      <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>41.1</days_in_stock>
-      <inventory_age>3</inventory_age>
-      <turnover_rate>12.46</turnover_rate>
-      <sales_30_day>53</sales_30_day>
-      <sales_90_day>384</sales_90_day>
-      <weighted_daily_velocity>3.02</weighted_daily_velocity>
-      <last_sale_date>2026-12-14</last_sale_date>
+      <days_in_stock>40.8</days_in_stock>
+      <inventory_age>0</inventory_age>
+      <turnover_rate>12.59</turnover_rate>
+      <sales_30_day>54</sales_30_day>
+      <sales_90_day>385</sales_90_day>
+      <weighted_daily_velocity>3.04</weighted_daily_velocity>
+      <last_sale_date>2026-12-17</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
     <item sku="PB-CHSS-0.5-LB" status="Optimal" alert="Good">
@@ -301,21 +301,6 @@
       <last_sale_date>2026-12-02</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
-    <item sku="PB-GOAT-10-LB" status="No Sales" alert="Review">
-      <product_name>PB-GOAT-10-LB</product_name>
-      <qty_on_hand>6</qty_on_hand>
-      <qty_available>-1</qty_available>
-      <qty_allocated>7</qty_allocated>
-      <qty_on_order>0</qty_on_order>
-      <days_in_stock>0</days_in_stock>
-      <inventory_age>999</inventory_age>
-      <turnover_rate>0</turnover_rate>
-      <sales_30_day>0</sales_30_day>
-      <sales_90_day>0</sales_90_day>
-      <weighted_daily_velocity>0</weighted_daily_velocity>
-      <last_sale_date></last_sale_date>
-      <estimated_value>0</estimated_value>
-    </item>
     <item sku="PB-GRFD-10-LB" status="No Sales" alert="Review">
       <product_name>PB-GRFD-10-LB</product_name>
       <qty_on_hand>15</qty_on_hand>
@@ -378,16 +363,16 @@
     </item>
     <item sku="PB-HRSE-SO-10-LB" status="Optimal" alert="Good">
       <product_name>PB-HRSE-SO-10-LB</product_name>
-      <qty_on_hand>40</qty_on_hand>
+      <qty_on_hand>38</qty_on_hand>
       <qty_available>38</qty_available>
-      <qty_allocated>2</qty_allocated>
+      <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>22.1</days_in_stock>
+      <days_in_stock>22</days_in_stock>
       <inventory_age>5</inventory_age>
-      <turnover_rate>26.46</turnover_rate>
+      <turnover_rate>28.07</turnover_rate>
       <sales_30_day>16</sales_30_day>
-      <sales_90_day>261</sales_90_day>
-      <weighted_daily_velocity>1.72</weighted_daily_velocity>
+      <sales_90_day>263</sales_90_day>
+      <weighted_daily_velocity>1.73</weighted_daily_velocity>
       <last_sale_date>2026-12-12</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -530,17 +515,17 @@
     </item>
     <item sku="PB-SOLS-10-LB" status="Optimal" alert="Good">
       <product_name>PB-SOLS-10-LB</product_name>
-      <qty_on_hand>23</qty_on_hand>
+      <qty_on_hand>21</qty_on_hand>
       <qty_available>21</qty_available>
-      <qty_allocated>2</qty_allocated>
+      <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>61</days_in_stock>
-      <inventory_age>4</inventory_age>
-      <turnover_rate>8.29</turnover_rate>
-      <sales_30_day>5</sales_30_day>
-      <sales_90_day>47</sales_90_day>
-      <weighted_daily_velocity>0.34</weighted_daily_velocity>
-      <last_sale_date>2026-12-13</last_sale_date>
+      <days_in_stock>54</days_in_stock>
+      <inventory_age>3</inventory_age>
+      <turnover_rate>9.46</turnover_rate>
+      <sales_30_day>7</sales_30_day>
+      <sales_90_day>49</sales_90_day>
+      <weighted_daily_velocity>0.39</weighted_daily_velocity>
+      <last_sale_date>2026-12-14</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
     <item sku="PB-TXPR-10-LB" status="Optimal" alert="Good">
@@ -1045,16 +1030,16 @@
     </item>
     <item sku="S-DUTCH-5-LB" status="Low Stock" alert="Critical">
       <product_name>S-DUTCH-5-LB</product_name>
-      <qty_on_hand>7</qty_on_hand>
+      <qty_on_hand>6</qty_on_hand>
       <qty_available>6</qty_available>
-      <qty_allocated>1</qty_allocated>
+      <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
       <days_in_stock>3.5</days_in_stock>
       <inventory_age>3</inventory_age>
-      <turnover_rate>148.9</turnover_rate>
-      <sales_30_day>16</sales_30_day>
-      <sales_90_day>257</sales_90_day>
-      <weighted_daily_velocity>1.69</weighted_daily_velocity>
+      <turnover_rate>174.39</turnover_rate>
+      <sales_30_day>17</sales_30_day>
+      <sales_90_day>258</sales_90_day>
+      <weighted_daily_velocity>1.72</weighted_daily_velocity>
       <last_sale_date>2026-12-14</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
@@ -1120,17 +1105,17 @@
     </item>
     <item sku="S-RICE-5-LB" status="Overstock" alert="Warning">
       <product_name>S-RICE-5-LB</product_name>
-      <qty_on_hand>305</qty_on_hand>
+      <qty_on_hand>292</qty_on_hand>
       <qty_available>292</qty_available>
-      <qty_allocated>13</qty_allocated>
+      <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>127.3</days_in_stock>
-      <inventory_age>7</inventory_age>
-      <turnover_rate>4.14</turnover_rate>
-      <sales_30_day>34</sales_30_day>
-      <sales_90_day>311</sales_90_day>
-      <weighted_daily_velocity>2.29</weighted_daily_velocity>
-      <last_sale_date>2026-12-10</last_sale_date>
+      <days_in_stock>113</days_in_stock>
+      <inventory_age>2</inventory_age>
+      <turnover_rate>4.5</turnover_rate>
+      <sales_30_day>47</sales_30_day>
+      <sales_90_day>324</sales_90_day>
+      <weighted_daily_velocity>2.58</weighted_daily_velocity>
+      <last_sale_date>2026-12-15</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
     <item sku="S-TACKI-50-LB" status="Overstock" alert="Warning">
@@ -1165,15 +1150,15 @@
     </item>
     <item sku="SUSTANE-4-6-4" status="Optimal" alert="Good">
       <product_name>SUSTANE-4-6-4</product_name>
-      <qty_on_hand>11</qty_on_hand>
+      <qty_on_hand>10</qty_on_hand>
       <qty_available>9</qty_available>
-      <qty_allocated>2</qty_allocated>
+      <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>39.5</days_in_stock>
+      <days_in_stock>38.6</days_in_stock>
       <inventory_age>19</inventory_age>
-      <turnover_rate>12.9</turnover_rate>
+      <turnover_rate>14.6</turnover_rate>
       <sales_30_day>2</sales_30_day>
-      <sales_90_day>35</sales_90_day>
+      <sales_90_day>36</sales_90_day>
       <weighted_daily_velocity>0.23</weighted_daily_velocity>
       <last_sale_date>2026-11-28</last_sale_date>
       <estimated_value>0</estimated_value>
@@ -1300,17 +1285,17 @@
     </item>
     <item sku="TURF-TXN-5-LB" status="Overstock" alert="Warning">
       <product_name>TURF-TXN-5-LB</product_name>
-      <qty_on_hand>80</qty_on_hand>
+      <qty_on_hand>74</qty_on_hand>
       <qty_available>74</qty_available>
-      <qty_allocated>6</qty_allocated>
+      <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>341.5</days_in_stock>
-      <inventory_age>20</inventory_age>
-      <turnover_rate>1.67</turnover_rate>
-      <sales_30_day>2</sales_30_day>
-      <sales_90_day>33</sales_90_day>
-      <weighted_daily_velocity>0.22</weighted_daily_velocity>
-      <last_sale_date>2026-11-27</last_sale_date>
+      <days_in_stock>211.4</days_in_stock>
+      <inventory_age>1</inventory_age>
+      <turnover_rate>2.14</turnover_rate>
+      <sales_30_day>8</sales_30_day>
+      <sales_90_day>39</sales_90_day>
+      <weighted_daily_velocity>0.35</weighted_daily_velocity>
+      <last_sale_date>2026-12-16</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
     <item sku="TURF-W-BLUE-5-LB" status="Overstock" alert="Warning">
@@ -1403,21 +1388,6 @@
       <last_sale_date>2026-12-08</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
-    <item sku="W-ACLA-0.25-LB" status="Low Stock" alert="Critical">
-      <product_name>W-ACLA-0.25-LB</product_name>
-      <qty_on_hand>2</qty_on_hand>
-      <qty_available>-2</qty_available>
-      <qty_allocated>4</qty_allocated>
-      <qty_on_order>0</qty_on_order>
-      <days_in_stock>-1.3</days_in_stock>
-      <inventory_age>2</inventory_age>
-      <turnover_rate>296.06</turnover_rate>
-      <sales_30_day>43</sales_30_day>
-      <sales_90_day>146</sales_90_day>
-      <weighted_daily_velocity>1.53</weighted_daily_velocity>
-      <last_sale_date>2026-12-15</last_sale_date>
-      <estimated_value>0</estimated_value>
-    </item>
     <item sku="W-ASFA-0.25-LB" status="Overstock" alert="Warning">
       <product_name>W-ASFA-0.25-LB</product_name>
       <qty_on_hand>65</qty_on_hand>
@@ -1495,17 +1465,17 @@
     </item>
     <item sku="W-ESCA-0.25-LB" status="Low Stock" alert="Warning">
       <product_name>W-ESCA-0.25-LB</product_name>
-      <qty_on_hand>249</qty_on_hand>
-      <qty_available>245</qty_available>
-      <qty_allocated>4</qty_allocated>
+      <qty_on_hand>221</qty_on_hand>
+      <qty_available>221</qty_available>
+      <qty_allocated>0</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>13.6</days_in_stock>
-      <inventory_age>2</inventory_age>
-      <turnover_rate>38.01</turnover_rate>
-      <sales_30_day>306</sales_30_day>
-      <sales_90_day>2334</sales_90_day>
-      <weighted_daily_velocity>18.07</weighted_daily_velocity>
-      <last_sale_date>2026-12-15</last_sale_date>
+      <days_in_stock>11.9</days_in_stock>
+      <inventory_age>0</inventory_age>
+      <turnover_rate>43.27</turnover_rate>
+      <sales_30_day>330</sales_30_day>
+      <sales_90_day>2358</sales_90_day>
+      <weighted_daily_velocity>18.6</weighted_daily_velocity>
+      <last_sale_date>2026-12-17</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
     <item sku="W-HEAN-0.25-LB" status="Low Stock" alert="Critical">
@@ -1657,21 +1627,6 @@
       <sales_90_day>161</sales_90_day>
       <weighted_daily_velocity>0.93</weighted_daily_velocity>
       <last_sale_date>2026-12-15</last_sale_date>
-      <estimated_value>0</estimated_value>
-    </item>
-    <item sku="WB-CALN-0.5-LB" status="Low Stock" alert="Critical">
-      <product_name>WB-CALN-0.5-LB</product_name>
-      <qty_on_hand>0</qty_on_hand>
-      <qty_available>-2</qty_available>
-      <qty_allocated>2</qty_allocated>
-      <qty_on_order>0</qty_on_order>
-      <days_in_stock>-0.3</days_in_stock>
-      <inventory_age>15</inventory_age>
-      <turnover_rate>3840.61</turnover_rate>
-      <sales_30_day>162</sales_30_day>
-      <sales_90_day>947</sales_90_day>
-      <weighted_daily_velocity>7.96</weighted_daily_velocity>
-      <last_sale_date>2026-12-02</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
     <item sku="WB-CCN-0.5-LB" status="Overstock" alert="Warning">
@@ -1841,16 +1796,16 @@
     </item>
     <item sku="WB-XCVP-0.5-LB" status="Overstock" alert="Warning">
       <product_name>WB-XCVP-0.5-LB</product_name>
-      <qty_on_hand>130</qty_on_hand>
+      <qty_on_hand>129</qty_on_hand>
       <qty_available>128</qty_available>
-      <qty_allocated>2</qty_allocated>
+      <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>157.8</days_in_stock>
+      <days_in_stock>153.6</days_in_stock>
       <inventory_age>2</inventory_age>
-      <turnover_rate>2.87</turnover_rate>
-      <sales_30_day>18</sales_30_day>
-      <sales_90_day>92</sales_90_day>
-      <weighted_daily_velocity>0.81</weighted_daily_velocity>
+      <turnover_rate>2.92</turnover_rate>
+      <sales_30_day>19</sales_30_day>
+      <sales_90_day>93</sales_90_day>
+      <weighted_daily_velocity>0.83</weighted_daily_velocity>
       <last_sale_date>2026-12-15</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
