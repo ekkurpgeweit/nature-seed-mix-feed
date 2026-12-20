@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<current_stock generated_at="2026-12-20T17:42:38.362Z" sales_channel="woocommerce" feed_last_updated="2026-12-20">
+<current_stock generated_at="2026-12-20T22:16:01.685Z" sales_channel="woocommerce" feed_last_updated="2026-12-20">
   <summary>
-    <total_skus>120</total_skus>
+    <total_skus>121</total_skus>
     <total_value>7022</total_value>
-    <low_stock_count>23</low_stock_count>
+    <low_stock_count>24</low_stock_count>
     <overstock_count>55</overstock_count>
     <no_sales_count>7</no_sales_count>
     <new_count>0</new_count>
     <discontinued_count>11</discontinued_count>
-    <critical_alerts>17</critical_alerts>
+    <critical_alerts>18</critical_alerts>
     <warning_alerts>61</warning_alerts>
-    <avg_turnover_rate>98.97</avg_turnover_rate>
+    <avg_turnover_rate>108.51</avg_turnover_rate>
   </summary>
   <items>
     <item sku="2750AL-A" status="Overstock" alert="Warning">
@@ -1106,10 +1106,10 @@
     <item sku="S-RICE-5-LB" status="Overstock" alert="Warning">
       <product_name>S-RICE-5-LB</product_name>
       <qty_on_hand>292</qty_on_hand>
-      <qty_available>284</qty_available>
-      <qty_allocated>8</qty_allocated>
+      <qty_available>283</qty_available>
+      <qty_allocated>9</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>122.3</days_in_stock>
+      <days_in_stock>121.9</days_in_stock>
       <inventory_age>5</inventory_age>
       <turnover_rate>4.22</turnover_rate>
       <sales_30_day>38</sales_30_day>
@@ -1196,10 +1196,10 @@
     <item sku="TURF-FINE-5-LB" status="Overstock" alert="Warning">
       <product_name>TURF-FINE-5-LB</product_name>
       <qty_on_hand>237</qty_on_hand>
-      <qty_available>237</qty_available>
-      <qty_allocated>0</qty_allocated>
+      <qty_available>236</qty_available>
+      <qty_allocated>1</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>113.2</days_in_stock>
+      <days_in_stock>112.7</days_in_stock>
       <inventory_age>2</inventory_age>
       <turnover_rate>5.42</turnover_rate>
       <sales_30_day>20</sales_30_day>
@@ -1466,10 +1466,10 @@
     <item sku="W-ESCA-0.25-LB" status="Low Stock" alert="Warning">
       <product_name>W-ESCA-0.25-LB</product_name>
       <qty_on_hand>217</qty_on_hand>
-      <qty_available>205</qty_available>
-      <qty_allocated>12</qty_allocated>
+      <qty_available>203</qty_available>
+      <qty_allocated>14</qty_allocated>
       <qty_on_order>0</qty_on_order>
-      <days_in_stock>11.6</days_in_stock>
+      <days_in_stock>11.5</days_in_stock>
       <inventory_age>3</inventory_age>
       <turnover_rate>43.34</turnover_rate>
       <sales_30_day>289</sales_30_day>
@@ -1536,6 +1536,21 @@
       <sales_90_day>180</sales_90_day>
       <weighted_daily_velocity>1.02</weighted_daily_velocity>
       <last_sale_date>2026-12-06</last_sale_date>
+      <estimated_value>0</estimated_value>
+    </item>
+    <item sku="W-NAPU-0.25-LB" status="Low Stock" alert="Critical">
+      <product_name>W-NAPU-0.25-LB</product_name>
+      <qty_on_hand>0</qty_on_hand>
+      <qty_available>-1</qty_available>
+      <qty_allocated>1</qty_allocated>
+      <qty_on_order>0</qty_on_order>
+      <days_in_stock>-0.6</days_in_stock>
+      <inventory_age>33</inventory_age>
+      <turnover_rate>1253.17</turnover_rate>
+      <sales_30_day>0</sales_30_day>
+      <sales_90_day>309</sales_90_day>
+      <weighted_daily_velocity>1.72</weighted_daily_velocity>
+      <last_sale_date>2026-11-17</last_sale_date>
       <estimated_value>0</estimated_value>
     </item>
     <item sku="W-OESP-0.25-LB" status="Overstock" alert="Warning">
